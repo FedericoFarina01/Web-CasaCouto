@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Carilux",
+    "descripcion": "Catálogo de iluminación Carilux",
+    "imagen": "public/catalogo-carilux.png",
+    "url": "https://www.iluminacion.net/catalogos/carilux/cat05/index.asp"
+  },
+  {
+    "nombre": "Ferrolux",
+    "descripcion": "Catálogo de iluminación Ferrolux",
+    "imagen": "public/catalogo-ferrolux.png",
+    "url": "https://heyzine.com/flip-book/5deffa926b.html"
+  },
+  {
+    "nombre": "FW",
+    "descripcion": "Catálogo de iluminación FW",
+    "imagen": "public/catalogo-fw.png",
+    "url": "https://www.iluminacion.net/catalogos/fw/cat09/index.asp"
+  },
+  {
+    "nombre": "San Lorenzo",
+    "descripcion": "Catálogo San Lorenzo",
+    "imagen": "public/catalogo-sanLorenzo.jpeg",
+    "url": "https://heyzine.com/flip-book/29665bf5b6.html"
+  }
+]

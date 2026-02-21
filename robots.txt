@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.casacouto.com.ar/sitemap.xml
+
+# Disallow common non-content directories (if any)
+Disallow: /css/
+Disallow: /js/
