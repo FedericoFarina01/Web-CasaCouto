@@ -7,7 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initFormularioContacto();
 });
 
-
 /* ==============================
    THEME TOGGLE - Modo claro/oscuro
    ============================== */
